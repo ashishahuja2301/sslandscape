@@ -1,16 +1,19 @@
-# SS Landscaping: website preview
+# SS Landscaping: website previews
 
-**Live preview: https://ashishahuja2301.github.io/sslandscape/**
-Spanish version: https://ashishahuja2301.github.io/sslandscape/es/
+Two proposed homepage designs for SS Landscaping, a Hispanic-owned landscaping company in Greater Orlando. They are shared for review and are not the live business site yet.
 
-A proposed homepage for SS Landscaping, a Hispanic-owned landscaping company in Greater Orlando. It is shared for review and is not the live business site yet.
+| Design | English | Spanish |
+|---|---|---|
+| **Sendero**: dark green and gold, bold headlines, new logo | https://ashishahuja2301.github.io/sslandscape/ | https://ashishahuja2301.github.io/sslandscape/es/ |
+| **Stone & Palm**: warm and editorial, terracotta and sand, large photos | https://ashishahuja2301.github.io/sslandscape/stone-palm/ | https://ashishahuja2301.github.io/sslandscape/stone-palm/es/ |
 
 ## What to look at
 
-- How it looks and reads on a phone and on a computer
-- The overhead backyard photo at the top. On a phone, tap the numbered circles; on a computer, click them. Each one opens that service.
-- The EN / ES switch in the top bar, which changes the whole page to Spanish
-- The service-area map, and the quote form near the bottom
+- How each one looks and reads on a phone and on a computer
+- Which one feels more like SS Landscaping
+- The English / Español switch at the top, which changes the whole page to Spanish
+- Sendero only: the overhead backyard photo at the top. Tap or click a numbered circle and it opens that service. Further down there's a map of the cities served.
+- Stone & Palm only: the project photo gallery
 
 ## Placeholder content
 
@@ -20,4 +23,4 @@ These parts are samples and will be replaced before launch:
 - **Phone, email, hours and reviews:** placeholders until the owner confirms them.
 - **Quote form:** checks every field but does not send anywhere yet.
 
-Search engines are told not to index this preview.
+Search engines are told not to index these previews.
